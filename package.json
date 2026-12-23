@@ -8,6 +8,7 @@
     "prebuild": "run-s prep",
     "build": "astro build",
     "postbuild": "npm run post",
+    "check-vacancy-links": "node --env-file=.env node_modules/.bin/jiti scripts/check-vacancy-links.ts",
     "cloudflare:build": "jiti scripts/build.ts",
     "create": "plop --plopfile config/plop/plopfile.mjs",
     "create:api": "plop --plopfile config/plop/plopfile.mjs api",
