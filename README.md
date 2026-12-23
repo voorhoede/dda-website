@@ -16,6 +16,7 @@ All documentation is located in [`docs/`](docs/):
 - [Routing](docs/routing.md)
 - [Search Engine Optimisation (SEO)](docs/seo.md)
 - [Testing](docs/testing.md)
+- [Vacancy link check](docs/vacancy-link-check.md)
 
 ## Commands
 
